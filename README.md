@@ -34,17 +34,6 @@ Information Security** at ASOIU (2024–2028). I find the gaps before the bad gu
 
 ---
 
-### 🎯 Focus Areas
-
-```
-Active Directory    Kerberoasting · AS-REP · ACL abuse · ADCS (ESC1/ESC8) · DCSync · trust attacks
-Network             Multi-hop pivoting & tunneling (ligolo-ng, chisel) · relay / coercion
-Privilege Esc       Linux (SUID, sudo, cron, caps) · Windows (service/token/scheduler abuse)
-Web Exploitation    SQLi · XXE · SSTI · file upload bypass · LFI→RCE · command injection
-Post-Exploitation   Credential pillaging · DPAPI · persistence · cross-forest escalation
-```
-
----
 
 ### 🛠️ Skills & Tools
 
